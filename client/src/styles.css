@@ -1078,33 +1078,33 @@ a.info-item:hover strong {
 /* ==========================================================
    COLOURS — change them here (one place for site + dashboard).
    To try another accent, change only --accent, e.g.
-   rose pink #e8a0b4 (Iqra's accent)
+   rose pink #c9a86a (Iqra's accent)
    (Dashboard → Settings → Theme colour also overrides --accent.)
    ========================================================== */
 :root {
-  --bg: #161214;        /* page background */
-  --surface: #1b1518;   /* alternate sections */
-  --card: #1e191c;      /* cards, pills */
-  --line: #33262c;      /* hairlines, borders */
-  --text: #f5ecee;      /* main text */
-  --muted: #b8a3ab;     /* secondary text */
-  --accent: #e8a0b4;    /* the one accent colour */
-  --on-accent: #2a1219; /* text on accent */
-  --pearl: #f6e3e8;     /* light certificate card */
-  --warm: #2a1d21;      /* warm dark certificate card */
+  --bg: #0c1210;        /* page background */
+  --surface: #101815;   /* alternate sections */
+  --card: #141d19;      /* cards, pills */
+  --line: #243830;      /* hairlines, borders */
+  --text: #f2efe6;      /* main text */
+  --muted: #a8b5a9;     /* secondary text */
+  --accent: #c9a86a;    /* the one accent colour */
+  --on-accent: #241a08; /* text on accent */
+  --pearl: #f3ead8;     /* light certificate card */
+  --warm: #1c2b23;      /* warm dark certificate card */
   --outline: #3a3a3a;   /* outlined giant year, ring lines */
 
   /* names used by the dashboard styles (derived from the colours above) */
   --bg-alt: var(--surface);
   --surface-2: var(--card);
   --border: var(--line);
-  --border-strong: #4a343d;
+  --border-strong: #33503f;
   --heading: var(--text);
-  --accent-rgb: 232, 160, 180;
+  --accent-rgb: 201, 168, 106;
   --accent-2: var(--accent);
   --accent-hover: color-mix(in srgb, var(--accent) 88%, white);
   --nav-bg: var(--bg);
-  --input-bg: #1a1417;
+  --input-bg: #0e1512;
   --ph-bg: var(--surface);
   --shadow: 0 16px 40px -16px rgba(0, 0, 0, 0.7);
   --shadow-sm: 0 6px 16px -8px rgba(0, 0, 0, 0.6);

@@ -4,12 +4,12 @@ import { api } from '../../api';
 import { useSite } from '../../context/SiteContext';
 import { PageHead, useToast } from '../ui';
 
-const COLORS = ['#e8a0b4', '#e58bb1', '#d97b9c', '#f0b7c6', '#c9a4c4', '#a8b8e8', '#9fd8c9', '#ede6da'];
+const COLORS = ['#c9a86a', '#e58bb1', '#d97b9c', '#f0b7c6', '#c9a4c4', '#a8b8e8', '#9fd8c9', '#ede6da'];
 
 export default function SettingsPage() {
   const { profile, reload, applyAccent } = useSite();
   const toast = useToast();
-  const [color, setColor] = useState(profile?.accentColor || '#e8a0b4');
+  const [color, setColor] = useState(profile?.accentColor || '#c9a86a');
   const [pw, setPw] = useState({ currentPassword: '', newPassword: '', confirm: '' });
   const [busy, setBusy] = useState(false);
 
